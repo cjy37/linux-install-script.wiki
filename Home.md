@@ -1,8 +1,8 @@
 CentOS installScript:
 `
   wget https://github.com/cjy37/linux-asp.net-installScript/blob/master/centos-installScript
-<br/>
+\n
   chmod +x centos-installScript
-<br/>
+\n
  ./centos-installScript
 `
