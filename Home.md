@@ -3,11 +3,11 @@
 * `unzip master`
 * `cd linux-asp.net-installScript-master/`
 
-### 2. CentOS: 
+### CentOS: 
 * `chmod +x centos-installScript`
 * `./centos-installScript`
 
-### 2. fedora: 
+### Fedora: 
 * `chmod +x fedora-installScript`
 * `./fedora-installScript`
 
