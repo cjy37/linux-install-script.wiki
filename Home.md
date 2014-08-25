@@ -1,4 +1,5 @@
-### [NEWS](https://github.com/cjy37/linux-asp.net-installScript/wiki/NEWS)
+1. [HOME](https://github.com/cjy37/linux-asp.net-installScript/wiki)
+2. [NEWS](https://github.com/cjy37/linux-asp.net-installScript/wiki/NEWS)
 
 ### 1. Download and unzip:
 ```
