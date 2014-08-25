@@ -1,3 +1,5 @@
+### [NEWS](https://github.com/cjy37/linux-asp.net-installScript/wiki/NEWS)
+
 ### 1. Download and unzip:
 ```
 wget https://github.com/cjy37/linux-asp.net-installScript/archive/master.zip
