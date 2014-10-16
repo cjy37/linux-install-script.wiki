@@ -1,40 +1,7 @@
-linux-asp.net-installScript
-===========================
+# 08/20/2014 Ubuntu install：
+* mono v3.6.0
+* Jexus v5.5.3
 
-MONO asp.net mysql redis haproxy install Script
-
-### 1. Download and unzip:
-```
-cd /tmp
-wget https://github.com/cjy37/linux-asp.net-installScript/archive/master.zip
-unzip master
-cd linux-asp.net-installScript-master/
-```
-
-
-### 1.1 Ubuntu:
-```
-cd /tmp
-wget https://github.com/cjy37/linux-asp.net-installScript/raw/master/ubuntu-installScript
-chmod +x ubuntu-installScript
-sudo ./ubuntu-installScript
-```
-Function Menu:                                                         
-![screen shot](https://raw.github.com/cjy37/linux-asp.net-installScript/master/Ubuntu_install_menu.jpg)
-
-
-
-
-### 1.2 CentOS: 
-```
-chmod +x centos-installScript
-./centos-installScript
-```
-![screen shot](https://raw.github.com/cjy37/linux-asp.net-installScript/master/centos-install.png)
-
-### 1.3 Fedora: 
-```
-chmod +x fedora-installScript
-./fedora-installScript
-```
-![screen shot](https://raw.github.com/cjy37/linux-asp.net-installScript/master/fedora-install.png)
+# 10/16/2014 Ubuntu/CentOS/Fedora install：
+* mono v3.10.0
+* Jexus v5.6.3
