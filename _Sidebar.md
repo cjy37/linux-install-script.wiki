@@ -1,4 +1,4 @@
-# 1. [NEWS](https://github.com/cjy37/linux-asp.net-installScript/wiki)
+# 1. [NEWS](https://github.com/cjy37/linux-asp.net-installScript/wiki#)
 # 2. [Usage](https://github.com/cjy37/linux-asp.net-installScript)
 ##     * [Ubuntu install Script](https://github.com/cjy37/linux-asp.net-installScript#11-ubuntu)
 ##     * [Centos install Script](https://github.com/cjy37/linux-asp.net-installScript#12-centos)
