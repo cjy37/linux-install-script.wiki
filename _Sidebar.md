@@ -3,4 +3,4 @@
 ##     * [Ubuntu12.4 Install](https://github.com/cjy37/linux-asp.net-installScript#11-ubuntu)
 ##     * [Centos6 Install](https://github.com/cjy37/linux-asp.net-installScript#12-centos6)
 ##     * [Centos7 Install](https://github.com/cjy37/linux-asp.net-installScript#13-centos7)
-##     * [Fedora19/20 Install](https://github.com/cjy37/linux-asp.net-installScript##14-fedora1920)
+##     * [Fedora19/20 Install](https://github.com/cjy37/linux-asp.net-installScript#14-fedora1920)
