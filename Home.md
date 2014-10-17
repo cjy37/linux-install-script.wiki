@@ -1,13 +1,13 @@
 # 10/17/2014  Ubuntu/CentOS/Fedora install：
-1. Ubuntu v12.04 install Script
+1. Ubuntu v12.04 install
    mysql: MariaDB-10
-2. Centos v6 install Script
+2. Centos v6 install
    mysql: MariaDB-10
-3. Centos v7 install Script
-   mysql: MariaDB-10
-   nodejs
+3. Centos v7 install
+   mysql: MariaDB-10 | 
+   nodejs | 
    mongodb
-4. Fedora v19/20 install Script 
+4. Fedora v19/20 install
    mysql: MariaDB-10
 
 # 10/16/2014 Ubuntu/CentOS/Fedora install：
