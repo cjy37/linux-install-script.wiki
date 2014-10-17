@@ -2,7 +2,7 @@
 1. Centos script to separate into two versions in 6 and 7
 2. Mysql using versions of MariaDB-10
 3. CentOS7 increased: nodejs | mongo installation
-4. Automatic CeontOS5, 6, 7 with EPEL YUM source, so a lot less installation depend on the problem
+4. CeontOS5, 6, 7 Automatic usage EPEL YUM source, so a lot less installation depend on the problem
 
 # 10/16/2014 Ubuntu/CentOS/Fedora install：
 * mono v3.10.0
