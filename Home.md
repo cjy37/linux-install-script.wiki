@@ -1,14 +1,8 @@
 # 10/17/2014  Ubuntu/CentOS/Fedora install：
-1. Ubuntu v12.04 install
-   mysql: MariaDB-10
-2. Centos v6 install
-   mysql: MariaDB-10
-3. Centos v7 install
-   mysql: MariaDB-10 | 
-   nodejs | 
-   mongodb
-4. Fedora v19/20 install
-   mysql: MariaDB-10
+1. Centos script to separate into two versions in 6 and 7
+2. Mysql using versions of MariaDB-10
+3. CentOS7 increased: nodejs | mongo installation
+4. Automatic CeontOS5, 6, 7 with EPEL YUM source, so a lot less installation depend on the problem
 
 # 10/16/2014 Ubuntu/CentOS/Fedora install：
 * mono v3.10.0
